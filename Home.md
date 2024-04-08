@@ -2,5 +2,5 @@ Wiki grupo The cookers
 
 TEMAS:
 
-[NOTA A](a) /n
+[NOTA A](a)
 [TEST 1](test1)
