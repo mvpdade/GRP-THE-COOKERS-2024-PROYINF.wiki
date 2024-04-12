@@ -1,1 +1,3 @@
 # CRITERIOS DE ÉXITO
+
+*1.  Precisión en la Interpretación: El software deberá demostrar una precisión del 95% o superior en la interpretación de las imágenes médicas en las tres direcciones ortogonales, según la comparación con diagnósticos realizados por expertos médicos.
