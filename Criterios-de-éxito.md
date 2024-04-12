@@ -1,4 +1,4 @@
-# CRITERIOS DE ÉXITO
+
 
 1.  Útil visualización de las imágenes: El software muestra las imágenes de forma clara y ordenada, al presentar las imágenes en la resolución optima y tamaño adecuado, y así reducir el esfuerzo en la interpretación del profesional.
 
