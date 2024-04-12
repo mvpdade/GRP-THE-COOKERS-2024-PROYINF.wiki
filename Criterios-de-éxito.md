@@ -1,6 +1,6 @@
 # CRITERIOS DE ÉXITO
 
-1.  Precisión en la Interpretación: El software deberá demostrar una precisión del 95% o superior en la interpretación de las imágenes médicas en las tres direcciones ortogonales, según la comparación con diagnósticos realizados por Radiólogos y Tecnólogos médicos.
+1.  Útil visualización de las imágenes: El software deberá mostrar las imágenes de forma clara y ordenada, para reducir el esfuerzo en la interpretación del profesional.
 
 2.  Eficiencia en el Tiempo de Diagnóstico: Se espera que el software reduzca el tiempo necesario para interpretar y analizar las imágenes médicas en al menos un 50%, en comparación con los métodos de interpretación tradicionales.
 
