@@ -1,1 +1,1 @@
-#ACTORES RELEVANTES
+Radiologos y tecnologos medicos: Serán las personas que interactuaran con el software con la intención de visualizar la imagen en los distintos ejes
