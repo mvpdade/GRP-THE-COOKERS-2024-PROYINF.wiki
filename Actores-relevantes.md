@@ -1,1 +1,1 @@
-Radiologos y tecnologos medicos: Serán las personas que interactuaran con el software con la intención de visualizar la imagen en los distintos ejes
+Radiologos y tecnologos medicos: Serán las personas que interactuaran con el software con la intención de visualizar la imagen en los distintos ejes y detectar anomalias y/o realizar diagnosticos
