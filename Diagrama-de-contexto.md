@@ -1,3 +1,3 @@
-![asd](https://raw.githubusercontent.com/mvpdade/GRP-THE-COOKERS-2024-PROYINF/main/Contexto_1.drawio)
-
 el diagrama
+
+![Diagrama de contexto](https://github.com/mvpdade/GRP-THE-COOKERS-2024-PROYINF/blob/main/image.png)
