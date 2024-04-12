@@ -1,4 +1,4 @@
-Wiki grupo The cookers
+![](https://media.licdn.com/dms/image/C4E03AQHDIj4U4D9pRw/profile-displayphoto-shrink_800_800/0/1642619135820?e=2147483647&v=beta&t=2i-_8QFbfsB_TDWWLnS8zkHN2l9h_FiwS1OHs-lRgQg)Wiki grupo The cookers
 
 TEMAS:
 
