@@ -1,3 +1,3 @@
 Diagrama <HU-03: Carga de imagen>  
 
-![Diagramas de secuencia_1.0](https://github.com/mvpdade/GRP-THE-COOKERS-2024-PROYINF/blob/main/diagramaHU-03.png)
+https://github.com/mvpdade/GRP-THE-COOKERS-2024-PROYINF/blob/f8de0c9ccaf5896da412a35ccae040baee891ca7/DiagramaHU-03.png
