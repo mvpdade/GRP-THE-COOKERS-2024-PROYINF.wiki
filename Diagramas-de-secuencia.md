@@ -1,4 +1,8 @@
-Diagrama <HU-03: Carga de imagen>  
+Diagrama de secuencia para escenario de <HU-02: Trazar líneas con medidas>  
+
+![Diagramas de secuencia_1.0](https://github.com/mvpdade/GRP-THE-COOKERS-2024-PROYINF/blob/main/DiagramaHu-02.png)
+
+Diagrama de secuencia para escenario de <HU-03: Carga de imagen>  
 
 ![Diagramas de secuencia_1.0](https://github.com/mvpdade/GRP-THE-COOKERS-2024-PROYINF/blob/main/DiagramaHu-03.png)
 
