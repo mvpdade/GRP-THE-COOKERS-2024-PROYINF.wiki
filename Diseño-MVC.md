@@ -4,4 +4,4 @@ El escenario relevante es la visualización de Imágenes de Escáneres Médicos 
 
 Un diagrama de como seria el MVC es el siguiente:
 
-![Diagramas de secuencia_1.0](
+![Diagramas de secuencia_1.0](https://github.com/mvpdade/GRP-THE-COOKERS-2024-PROYINF/blob/main/MVC.drawio.png)
