@@ -1,5 +1,7 @@
-Integración de Google Login en la Aplicación de Visualización de Imágenes Médicas
-Introducción
+# Integración de Google Login en la Aplicación de Visualización de Imágenes Médicas
+
+## Introducción
+
 Para asegurar que solo usuarios autorizados puedan acceder a la aplicación de visualización de imágenes médicas, podemos integrar una API de Google Login. Esto permitirá verificar la identidad de los usuarios a través de sus cuentas de Google y compararla con una base de datos de usuarios autorizados, como doctores, radiólogos, tecnólogos y pacientes.
 
 Requisitos Previos
