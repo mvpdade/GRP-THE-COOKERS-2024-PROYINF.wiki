@@ -47,6 +47,8 @@ Validación Continua: La validación continua de cada HU implementada permitió 
 
 Utilización de Herramientas Adecuadas: El uso de herramientas adecuadas para la gestión del proyecto y el desarrollo del software facilitó el proceso de implementación y la colaboración entre los miembros del equipo.
 
+Cabe recalcar que la HU 2 fue modificada para una mejor implementación y entendimiento del programa.
+
 
 
 
