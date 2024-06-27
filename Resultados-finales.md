@@ -1,4 +1,4 @@
-Aspectos Trabajados
+
 En nuestro proyecto de software, logramos implementar todas las historias de usuario (HU) planificadas. A continuación, se describen las HU trabajadas y su correspondiente cumplimiento:
 
 HU-01: Visualización de Imágenes en 3D
