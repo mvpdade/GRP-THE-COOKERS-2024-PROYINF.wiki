@@ -23,3 +23,5 @@ Base de Datos: Una base de datos (por ejemplo, MySQL, PostgreSQL, etc.) que cont
 * Crear una Tabla de Usuarios Autorizados
 * Agregar Usuarios Autorizados
 
+Con esta integración, solo los usuarios autorizados pueden acceder a la aplicación de visualización de imágenes médicas después de iniciar sesión con sus cuentas de Google. La autenticación y autorización se manejan de manera segura, permitiendo un acceso controlado a los datos médicos sensibles.
+
