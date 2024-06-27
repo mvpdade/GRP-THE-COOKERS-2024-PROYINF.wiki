@@ -32,13 +32,19 @@ Carga de Imagen por Arrastre: Dado un radiólogo o cardiólogo identificado en e
 Notificación de Carga Exitosa: Dado un radiólogo o cardiólogo identificado en el sistema, cuando este cargue una imagen en el software, entonces el software debe enviarle una notificación de que la imagen se ha cargado correctamente.
 
 Evaluación del Proyecto
+
 Cumplimiento de los Objetivos
+
 Como grupo, consideramos que el proyecto fue un éxito. Logramos cumplir con todos los objetivos planteados, que incluían la implementación de las HU documentadas. La funcionalidad del software fue verificada y validada en cada iteración, cumpliendo con los criterios de aceptación establecidos.
 
 Puntos que Influyeron en el Resultado del Proyecto
+
 Colaboración Efectiva: La comunicación y colaboración dentro del equipo fueron claves para asegurar que todos los miembros estuvieran alineados con los objetivos del proyecto y pudieran contribuir de manera efectiva.
+
 Planificación Detallada: La planificación cuidadosa de las tareas y la gestión del tiempo permitieron que el proyecto avanzara de manera constante y organizada.
+
 Validación Continua: La validación continua de cada HU implementada permitió detectar y corregir problemas rápidamente, asegurando que el producto final cumpliera con las expectativas de los usuarios.
+
 Utilización de Herramientas Adecuadas: El uso de herramientas adecuadas para la gestión del proyecto y el desarrollo del software facilitó el proceso de implementación y la colaboración entre los miembros del equipo.
 
 
