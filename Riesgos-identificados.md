@@ -9,7 +9,7 @@
   - Realizar pruebas exhaustivas con diferentes versiones de archivos DICOM.
   - Colaborar con expertos en DICOM para asegurar la compatibilidad.
 - **Estado del riesgo**: Inactivo
-- **Exposición**: Alto
+- **Exposición**: Alta
 
 ---
 
@@ -22,7 +22,7 @@
   - Implementar un proceso riguroso de validación y verificación de los algoritmos utilizados.
   - Realizar pruebas con imágenes de referencia y consultas con profesionales médicos.
 - **Estado del riesgo**: Inactivo
-- **Exposición**: Alto
+- **Exposición**: Alta
 
 ---
 
@@ -35,7 +35,7 @@
   - Implementar estándares abiertos.
   - Realizar comparaciones sistemáticas con otros software de referencia.
 - **Estado del riesgo**: Inactivo
-- **Exposición**: Medio
+- **Exposición**: Media
 
 ---
 
@@ -48,5 +48,5 @@
   - Establecer un plan financiero detallado.
   - Asegurar fuentes de financiamiento adicionales si es necesario.
 - **Estado del riesgo**: Inactivo
-- **Exposición**: Medio
+- **Exposición**: Media
 
