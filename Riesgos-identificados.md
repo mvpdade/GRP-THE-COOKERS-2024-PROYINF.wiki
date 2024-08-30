@@ -14,7 +14,7 @@
 ---
 
 ### Riesgo 2: Errores en el procesamiento de imágenes que afecten la precisión diagnóstica
-- **Descripción**: El software podría tener errores que lleven a diagnósticos incorrectos, debido a fallas en los algoritmos de procesamiento de imágenes.
+- **Descripción**: El software podría tener errores que lleven a diagnósticos incorrectos, al tener fallas en los algoritmos de procesamiento de imágenes.
 - **Qué afecta**: Precisión del diagnóstico médico.
 - **Impacto**: Alto
 - **Probabilidad**: Media
