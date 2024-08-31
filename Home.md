@@ -12,9 +12,8 @@ TEMAS:
 [Diseño MVC](Diseño-MVC)  
 [Stack de desarrollo](Stack-de-desarrollo)  
 [Servicios](Servicios)
-
 [Resultados finales](Resultados-finales)
 
-[Autoevaluacion en base a SEMAT](Autoevaluacion-en-base-a-SEMAT)
+[Autoevaluacion en base a SEMAT](Autoevaluacion-en-base-a-SEMAT)  
 [Riesgos Identificados](Riesgos-identificados)
 
