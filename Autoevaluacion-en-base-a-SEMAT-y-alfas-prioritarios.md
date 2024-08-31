@@ -28,3 +28,7 @@ Justificación: El equipo ha logrado ajustar una forma de trabajo que se conside
 -Equipo:  
 Estado actual: Colaborando  
 Justificación: Existe comunicación efectiva en el equipo y se ha desarrollado un sistema de trabajo que nos ha permitido trabajar de forma cohesiva.
+  
+alfas prioritarios:  
+Consideramos que los dos alfas más esenciales en este momento son Requisitos y Sistema de Software. Esta decisión se basa en la complejidad que conlleva migrar un programa de un entorno local a uno web. En un entorno local, donde el programa solía ejecutarse, teníamos control total sobre los recursos, el hardware y las configuraciones del sistema operativo. Sin embargo, al moverlo a un entorno web, enfrentamos nuevos desafíos, como asegurar la accesibilidad desde distintos dispositivos, la escalabilidad para manejar múltiples usuarios simultáneamente, y la seguridad frente a amenazas externas.
+Medidas concretas serian un análisis y planificación de que cosas se deben modificar y cuales conservar, por ejemplo se necesitara incorporar una base de datos donde almacenar las imágenes DICOM.  
