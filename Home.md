@@ -14,6 +14,6 @@ TEMAS:
 [Servicios](Servicios)
 [Resultados finales](Resultados-finales)
 
-[Autoevaluacion en base a SEMAT](Autoevaluacion-en-base-a-SEMAT)  
+[Autoevaluacion en base a SEMAT y alfas prioritarios](Autoevaluacion en base a SEMAT y alfas prioritarios)  
 [Riesgos Identificados](Riesgos-identificados)
 
