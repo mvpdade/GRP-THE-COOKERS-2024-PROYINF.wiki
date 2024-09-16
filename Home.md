@@ -18,4 +18,4 @@ TEMAS:
 [Riesgos Identificados](Riesgos-identificados)  
 [Proceso descrito por el cliente](Proceso%20descrito%20por%20el%20cliente)   
 [Justificacion HU prioritaria ‐ hito 2](Justificacion%20HU%20prioritaria%20‐%20hito%202)  
-[Planning pocker](Planning%20)  
+[Planning pocker](Planning%20pocker)  
