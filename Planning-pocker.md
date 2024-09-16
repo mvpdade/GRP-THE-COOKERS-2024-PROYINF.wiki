@@ -1,12 +1,12 @@
 Escala de Story Point (entre 1 y 7):
 
-1: Muy simple
-2: Simple
-3: Sencillo
-4: Intermedio
-5: Exigente
-6: Complejo
-7: Muy complejo
+1: Muy simple  
+2: Simple  
+3: Sencillo  
+4: Intermedio  
+5: Exigente  
+6: Complejo  
+7: Muy complejo  
 
 Resultados planning pocker (Se entrega un estimación por rango):
 
