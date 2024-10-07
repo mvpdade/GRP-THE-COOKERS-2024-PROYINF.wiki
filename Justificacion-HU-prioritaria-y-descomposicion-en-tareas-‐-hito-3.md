@@ -1,7 +1,7 @@
 HU elegida: <HU-04: Inicio de sesión>
 
 Justificación de prioridad:
-La HU4 tiene la mayor prioridad porque es la puerta de acceso a todas las funcionalidades del sistema. Contar con un inicio de sesión bien implementado es crucial para proteger la información y asegurarse de que solo las personas autorizadas tengan acceso a sus datos y funciones exclusivas. Establecer esta funcionalidad desde el principio crea una base sólida para desarrollar el resto de las historias de usuario que dependen de la autenticación.
+La HU4 tiene la mayor prioridad porque es la puerta de acceso a todas las funcionalidades del sistema. Contar con un inicio de sesión bien implementado es crucial para proteger la información y asegurarse de que solo las personas autorizadas tengan acceso a sus datos y funciones exclusivas. Establecer esta funcionalidad desde el principio crea una base sólida para desarrollar el resto de las historias de usuario que dependen de la autenticación, como por ejemplo la funcionalidad que permite a cada paciente acceder solo a sus imagenes.
 
 Tareas:
 1.- Crear la interfaz de inicio de sesión con campos para el correo y la contraseña, junto con mensajes de error para entradas inválidas.
