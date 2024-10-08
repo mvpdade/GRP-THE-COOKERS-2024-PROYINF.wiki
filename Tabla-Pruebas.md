@@ -1,1 +1,0 @@
-Estas son las pruebas que se hicieron para los endpoints
