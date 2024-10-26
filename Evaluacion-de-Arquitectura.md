@@ -25,12 +25,12 @@ Se sugiere optimizar las consultas a la base de datos.
 ### Disponibilidad
 Se recomienda implementar un sistema de monitoreo y alertas en tiempo real para detectar posibles fallos.
 
-## 5. Trade-offs y Riesgos
+## Trade-offs y Riesgos
 ### Trade-off entre Modificabilidad y Rendimiento
 Una mayor modularidad puede impactar el rendimiento debido a niveles adicionales de abstracción.
 
 ### Trade-off entre Seguridad y Usabilidad
 Aumentar la seguridad puede hacer que el sistema sea menos amigable para el usuario.
 
-## 6. Conclusión
+## Conclusión
 La evaluación arquitectónica permite asegurar que la arquitectura del sistema se alinea con las necesidades del cliente, manteniendo un balance adecuado entre modificabilidad, rendimiento y disponibilidad.
