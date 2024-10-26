@@ -22,5 +22,5 @@ TEMAS:
 [Justificacion HU prioritaria y descomposicion en tareas ‐ hito 3](Justificacion%20HU%20prioritaria%20y%20descomposicion%20en%20tareas%20‐%20hito%203)  
 [Tabla de Pruebas](Tabla-de-Pruebas)
 
-[Evaluacion de Arquitectura](Evaluacion-de-Arquitectura) 
+[Evaluacion de Arquitectura](Evaluacion-de-Arquitectura)  
 [Iteración de HU's](Iteración-de-HU's)
