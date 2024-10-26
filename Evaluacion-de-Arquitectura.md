@@ -1,9 +1,9 @@
 # Evaluación de Arquitectura
 
-## 1. Introducción
+## Introducción
 En esta sección se realiza una evaluación de la arquitectura del sistema utilizando el Método de Análisis de Trade-offs de Arquitectura (ATAM). El objetivo es identificar y analizar los principales concerns del cliente que afectan los atributos de calidad del sistema.
 
-## 2. Concerns del Cliente
+## Concerns del Cliente
 A continuación se presentan los concerns más relevantes del cliente que impactan en los atributos de calidad y en las decisiones arquitectónicas:
 
 ### Modificabilidad
@@ -15,22 +15,12 @@ El cliente necesita que el sistema responda rápidamente, especialmente en proce
 ### Disponibilidad
 El sistema debe estar accesible en todo momento, sin interrupciones en su funcionamiento.
 
-## 3. Impacto de los Concerns en la Arquitectura
-### Modificabilidad
-Se ha implementado una arquitectura modular que permite realizar cambios sin afectar otros módulos del sistema.
-
-### Rendimiento
-Se han optimizado los endpoints críticos y se utiliza caché para mejorar la velocidad de respuesta.
-
-### Disponibilidad
-El sistema cuenta con monitoreo y medidas de respaldo para asegurar su disponibilidad.
-
-## 4. Análisis y Sugerencias de Mejora
+## Análisis y Sugerencias de Mejora
 ### Modificabilidad
 Para mejorar la modularidad, se recomienda implementar servicios independientes para cada funcionalidad clave.
 
 ### Rendimiento
-Se sugiere optimizar las consultas a la base de datos e implementar un sistema de caché para reducir la latencia.
+Se sugiere optimizar las consultas a la base de datos.
 
 ### Disponibilidad
 Se recomienda implementar un sistema de monitoreo y alertas en tiempo real para detectar posibles fallos.
