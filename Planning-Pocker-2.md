@@ -1,4 +1,4 @@
-Escala de Story Point (entre 1 y 7):
+Escala de Story Point (entre 1 y 8):
 
 1: Muy simple  
 2: Simple  
