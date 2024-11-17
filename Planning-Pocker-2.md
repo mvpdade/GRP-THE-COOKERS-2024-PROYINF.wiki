@@ -22,4 +22,4 @@ Estimación grupal: [2-4]
 Estimación grupal: [3-4]
 
 <HU-05: Trazado de líneas>  
-Estimación grupal: [7-8]
+Estimación grupal: [8]
