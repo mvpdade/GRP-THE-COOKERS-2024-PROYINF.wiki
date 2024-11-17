@@ -26,4 +26,4 @@ La estimación se mantiene igual dado que no hubo complicaciones en el trabajo.
 
 <HU-05: Trazado de líneas>  
 Estimación grupal: [8]
-La estimación subió, dado que se nos complico mas de lo que pensábamos el desarrollo de esta HU.
+La estimación subió, dado que se nos complico mas de lo que pensábamos el desarrollo de esta HU y nos centramos mas en las HU's anteriores.
