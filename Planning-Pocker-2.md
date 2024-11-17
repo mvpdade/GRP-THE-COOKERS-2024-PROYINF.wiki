@@ -7,9 +7,8 @@ Escala de Story Point (entre 1 y 7):
 5: Exigente  
 6: Complejo  
 7: Muy complejo
-8: Demasiado complejo  
 
-9: 99% imposible nivel skibidi Dios, si te ríes pierdes
+8: Demasiado complejo  
 
 Resultados planning pocker (Se entrega un estimación por rango):
 
