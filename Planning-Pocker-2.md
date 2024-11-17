@@ -7,6 +7,7 @@ Escala de Story Point (entre 1 y 7):
 5: Exigente  
 6: Complejo  
 7: Muy complejo
+
 8: Demasiado complejo  
 
 Resultados planning pocker (Se entrega un estimación por rango):
