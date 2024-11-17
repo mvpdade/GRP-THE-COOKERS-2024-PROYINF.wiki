@@ -15,11 +15,14 @@ Resultados planning pocker (Se entrega un estimación por rango):
 <HU-02: Interacción con imágenes>  
 Estimación grupal: [7-8]
 La estimación subió dado que hubo problemas con la interacción de imágenes 3D, se subestimo la dificultad.
+
 <HU-03: Carga de imagen>  
 Estimación grupal: [3-4]
+La estimación bajó dado que fue mas simple la carga de imágenes.
 
 <HU-04: Inicio de sesión>  
 Estimación grupal: [3-4]
+
 
 <HU-05: Trazado de líneas>  
 Estimación grupal: [8]
