@@ -22,7 +22,8 @@ La estimación bajó dado que fue mas simple la carga de imágenes.
 
 <HU-04: Inicio de sesión>  
 Estimación grupal: [3-4]
-
+La estimación se mantiene igual dado que no hubo complicaciones en el trabajo.
 
 <HU-05: Trazado de líneas>  
 Estimación grupal: [8]
+La estimación subió, dado que se nos complico mas de lo que pensábamos el desarrollo de esta HU.
