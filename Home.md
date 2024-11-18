@@ -20,7 +20,7 @@ TEMAS:
 [Justificacion HU prioritaria ‐ hito 2](Justificacion%20HU%20prioritaria%20‐%20hito%202)  
 [Planning pocker](Planning%20pocker)  
 [Justificacion HU prioritaria y descomposicion en tareas ‐ hito 3](Justificacion%20HU%20prioritaria%20y%20descomposicion%20en%20tareas%20‐%20hito%203)  
-[Tabla de Pruebas](Tabla-de-Pruebas)
+[Tabla de Pruebas](Tabla-de-Pruebas)  
 [Planning Pocker 2](Planning-Pocker-2) 
 
 [Evaluacion de Arquitectura](Evaluacion-de-Arquitectura)  
